@@ -60,8 +60,8 @@ orderAcknowledgementType "ONGENERALORDERISSUED"
 researchPrerequisites
 	NumResearchPrerequisites 1
 		ResearchPrerequisite
-		Subject "RESEARCH_E4X_HeroCommandTechAccess"
-		Level 1
+			Subject "RESEARCH_E4X_HeroCommandTechAccess"
+			Level 1
 	RequiredFactionNameID ""
 	RequiredCompletedResearchSubjects 0
 nameStringID "IDS_Ability_E4X_SpawnHeroCommandTech_NAME"

@@ -12,19 +12,19 @@ instantAction
 	buffInstantActionType "ApplyBuffToTargetNoFilterNoRange"
 	instantActionTriggerType "OnDelay"
 	delayTime 15.000000
-    buffType "BuffDetectMinesPhaseTarget"
+	buffType "BuffDetectMinesPhaseTarget"
 instantAction
 	buffInstantActionType "ApplyBuffToSelf"
 	instantActionTriggerType "OnDelay"
 	delayTime 0.000000
-    buffType "BuffDetectMinesTechSelf"
+	buffType "BuffDetectMinesTechSelf"
 	effectInfo
-	effectAttachInfo
-		attachType "Invalid"
-	smallEffectName ""
-	mediumEffectName ""
-	largeEffectName ""
-	soundID ""
+		effectAttachInfo
+			attachType "Invalid"
+		smallEffectName ""
+		mediumEffectName ""
+		largeEffectName ""
+		soundID ""
 numPeriodicActions 0
 numOverTimeActions 0
 numEntityModifiers 0

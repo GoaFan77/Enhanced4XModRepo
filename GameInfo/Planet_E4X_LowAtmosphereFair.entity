@@ -55,13 +55,13 @@ planetResourceSetupInfo
 		maxCount 0
 		extractionRate 0.000000
 		refineryRate 0.000000
-        maxRefineryCount 6
+		maxRefineryCount 6
 	neutralCrystalResourceAsteroidSetup
 		minCount 0
 		maxCount 0
 		extractionRate 0.000000
 		refineryRate 0.000000
-        maxRefineryCount 6
+		maxRefineryCount 6
 isAsteroid FALSE
 healthRegenRate 6.000000
 planetUpgradeDef
@@ -285,7 +285,7 @@ planetUpgradeDef
 			tradeIncomeModifier 0.440000
 			shipBuildRateModifier 0.500000
 			cultureSpreadRateModifier -0.500001
-path:Smuggler
+	path:Smuggler
 		stageCount 4
 		stage
 			price

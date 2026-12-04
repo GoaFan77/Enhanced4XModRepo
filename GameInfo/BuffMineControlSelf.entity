@@ -12,7 +12,7 @@ instantAction
 	buffInstantActionType "ApplyBuffToTargetNoFilterNoRange"
 	instantActionTriggerType "OnDelay"
 	delayTime 20.000000
-    buffType "BuffMineControlTarget"
+	buffType "BuffMineControlTarget"
 numPeriodicActions 0
 numOverTimeActions 0
 numEntityModifiers 0

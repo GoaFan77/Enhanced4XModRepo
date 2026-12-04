@@ -13,10 +13,10 @@ instantAction
 	instantActionTriggerType "OnDelay"
 	delayTime 0.000000
 	damage
-	Level:0 175.000000
-	Level:1 350.000000
-	Level:2 525.000000
-	Level:3 525.000000
+		Level:0 175.000000
+		Level:1 350.000000
+		Level:2 525.000000
+		Level:3 525.000000
 	damageAffectType "AFFECTS_ONLY_HULL"
 	damageType "ENERGY"
 	isDamageShared FALSE
@@ -25,10 +25,10 @@ instantAction
 	instantActionTriggerType "OnDelay"
 	delayTime 0.000000
 	antiMatter
-	Level:0 60.000000
-	Level:1 120.000000
-	Level:2 180.000000
-	Level:3 180.000000
+		Level:0 60.000000
+		Level:1 120.000000
+		Level:2 180.000000
+		Level:3 180.000000
 numPeriodicActions 0
 numOverTimeActions 0
 numEntityModifiers 0

@@ -39,12 +39,12 @@ Weapon
 	Duration 0.000000
 	fireConstraintType "Research"
 	researchPrerequisites
-			 	NumResearchPrerequisites 1
-			 	ResearchPrerequisite
-					Subject "RESEARCH_E4X_ArtifactStarBase"
-					Level 1
-				RequiredFactionNameID ""
-				RequiredCompletedResearchSubjects 0
+		NumResearchPrerequisites 1
+		ResearchPrerequisite
+			Subject "RESEARCH_E4X_ArtifactStarBase"
+			Level 1
+		RequiredFactionNameID ""
+		RequiredCompletedResearchSubjects 0
 	WeaponEffects
 		weaponType "Projectile"
 		burstCount 1
@@ -84,12 +84,12 @@ Weapon
 	Duration 3.250000
 	fireConstraintType "Research"
 	researchPrerequisites
-			 	NumResearchPrerequisites 1
-			 	ResearchPrerequisite
-					Subject "RESEARCH_E4X_ArtifactStarBase"
-					Level 1
-				RequiredFactionNameID ""
-				RequiredCompletedResearchSubjects 0
+		NumResearchPrerequisites 1
+		ResearchPrerequisite
+			Subject "RESEARCH_E4X_ArtifactStarBase"
+			Level 1
+		RequiredFactionNameID ""
+		RequiredCompletedResearchSubjects 0
 	WeaponEffects
 		weaponType "Beam"
 		burstCount 1
@@ -137,12 +137,12 @@ Weapon
 	Duration 0.000000
 	fireConstraintType "Research"
 	researchPrerequisites
-			 	NumResearchPrerequisites 1
-			 	ResearchPrerequisite
-					Subject "RESEARCH_E4X_ArtifactStarBase"
-					Level 1
-				RequiredFactionNameID ""
-				RequiredCompletedResearchSubjects 0
+		NumResearchPrerequisites 1
+		ResearchPrerequisite
+			Subject "RESEARCH_E4X_ArtifactStarBase"
+			Level 1
+		RequiredFactionNameID ""
+		RequiredCompletedResearchSubjects 0
 	WeaponEffects
 		weaponType "Missile"
 		burstCount 2

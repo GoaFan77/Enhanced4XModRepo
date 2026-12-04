@@ -22,8 +22,8 @@ instantAction
 			minCount 1
 			maxCount 1
 		randomShipCount 0
-spawnShipsArrivalDelayTime 10.000000
-spawnShipsHyperspaceSpawnType "FleetBeacon"	
+	spawnShipsArrivalDelayTime 10.000000
+	spawnShipsHyperspaceSpawnType "FleetBeacon"	
 numPeriodicActions 0
 numOverTimeActions 0
 numEntityModifiers 1

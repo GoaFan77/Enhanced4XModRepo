@@ -5145,7 +5145,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
- effect
+effect
     name "EFFECT_SCATTERSHOT"
     fileName "Effect_FragmentationScattershot.ogg"
     type "Effect"
@@ -5160,7 +5160,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
- effect
+effect
     name "EFFECT_OVERCHARGE"
     fileName "Effect_Overcharge.ogg"
     type "Effect"
@@ -5175,7 +5175,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
- effect
+effect
     name "EFFECT_PURIFICATION"
     fileName "Effect_Purification.ogg"
     type "Effect"
@@ -5190,7 +5190,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
- effect
+effect
     name "EFFECT_CHASTICBURST"
     fileName "Effect_ChasticBurst.ogg"
     type "Effect"
@@ -5205,7 +5205,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
- effect
+effect
     name "EFFECT_SUBJUGATION"
     fileName "Effect_Subjugation.ogg"
     type "Effect"
@@ -5220,7 +5220,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
-  effect
+effect
     name "EFFECT_UNITYMASSMUZZLE"
     fileName "Effect_UnityMass_Charge.ogg"
     type "Effect"
@@ -5235,7 +5235,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
-  effect
+effect
     name "EFFECT_REPOSSESSION"
     fileName "Effect_Repossession.ogg"
     type "Effect"
@@ -5250,7 +5250,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
-  effect
+effect
     name "EFFECT_NANOLEECH"
     fileName "Effect_NanoLeech.ogg"
     type "Effect"
@@ -5265,7 +5265,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
-  effect
+effect
     name "EFFECT_NANOREMIT"
     fileName "Effect_NanoRemit.ogg"
     type "Effect"
@@ -5280,7 +5280,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
-  effect
+effect
     name "EFFECT_GRAVITYPULSE"
     fileName "Effect_GravityPulse.ogg"
     type "Effect"
@@ -5295,7 +5295,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
-  effect
+effect
     name "EFFECT_DISSEVER"
     fileName "Effect_Dissever.ogg"
     type "Effect"
@@ -5310,7 +5310,7 @@ effect
     fadeInTime 0.0
     fadeOutTime 0.0
     alternateGroup ""
-  effect
+effect
 	name "EFFECT_BOARDINGPODS_TECH"
 	fileName "Effect_EntryVehicleLaunch_Tech.ogg"
 	type "Effect"

@@ -62,7 +62,7 @@ instantAction
 	buffInstantActionType "ApplyBuffToTargetNoFilterNoRange"
 	instantActionTriggerType "OnDelay"
 	delayTime 6.000000
-    buffType "Buff_E4X_AncientCannonTarget"
+	buffType "Buff_E4X_AncientCannonTarget"
 numPeriodicActions 0
 numOverTimeActions 0
 numEntityModifiers 0

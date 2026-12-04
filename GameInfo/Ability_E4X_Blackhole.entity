@@ -26,8 +26,8 @@ onlyAutoCastWhenDamageTakenExceedsPerc 0.000000
 useCostType "Passive"
 researchPrerequisites
 	NumResearchPrerequisites 0
-		RequiredFactionNameID ""
-		RequiredCompletedResearchSubjects 0
+	RequiredFactionNameID ""
+	RequiredCompletedResearchSubjects 0
 nameStringID "IDS_ABILITY_STAR_BLACKHOLE_NAME"
 descStringID "IDS_ABILITY_STAR_BLACKHOLE_DESCRIPTION"
 hudIcon "HUDICON_ABILITY_BLACK_HOLE"

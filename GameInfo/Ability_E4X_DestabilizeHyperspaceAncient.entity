@@ -27,11 +27,11 @@ onlyAutoCastWhenDamageTakenExceedsPerc 0.000000
 useCostType "Passive"
 researchPrerequisites
 	NumResearchPrerequisites 1
-		ResearchPrerequisite
-			Subject "RESEARCH_E4X_ArtifactStarBase"
-			Level 1
-		RequiredFactionNameID ""
-		RequiredCompletedResearchSubjects 0
+	ResearchPrerequisite
+		Subject "RESEARCH_E4X_ArtifactStarBase"
+		Level 1
+	RequiredFactionNameID ""
+	RequiredCompletedResearchSubjects 0
 nameStringID "IDS_ABILITY_DESTABILIZEHYPERSPACE_NAME"
 descStringID "IDS_ABILITY_DESTABILIZEHYPERSPACE_DESCRIPTION"
 hudIcon "HUDICON_ABILITY_DESTABILIZEHYPERSPACE"

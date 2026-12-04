@@ -15,13 +15,13 @@ instantAction
 	delayTime 0.000000
 	buffType "Buff_E4X_MinorFactionCapitalShipMarker"
 	targetFilter
-	numOwnerships 1
+		numOwnerships 1
 		ownership "Player"
-	numObjects 1
+		numObjects 1
 		object "CapitalShip"
-	numSpaces 1
+		numSpaces 1
 		space "Normal"
-	numConstraints 1
+		numConstraints 1
 		constraint "NotIsMinorFactionOwned"
 	maxTargetCount
 		Level:0 -1.000000
@@ -29,25 +29,25 @@ instantAction
 		Level:2 -1.000000
 		Level:3 -1.000000
 	effectInfo
-	effectAttachInfo
-		attachType "Invalid"
-	smallEffectName ""
-	mediumEffectName ""
-	largeEffectName ""
-	soundID ""
+		effectAttachInfo
+			attachType "Invalid"
+		smallEffectName ""
+		mediumEffectName ""
+		largeEffectName ""
+		soundID ""
 instantAction
 	buffInstantActionType "ApplyBuffToTargetsAtOrbitBody"
 	instantActionTriggerType "OnDelay"
 	delayTime 5.000000
 	buffType "Buff_E4X_MinorFactionCapitalShipXP"
 	targetFilter
-	numOwnerships 1
+		numOwnerships 1
 		ownership "Player"
-	numObjects 1
+		numObjects 1
 		object "CapitalShip"
-	numSpaces 1
+		numSpaces 1
 		space "Normal"
-	numConstraints 1
+		numConstraints 1
 		constraint "NotIsMinorFactionOwned"
 	maxTargetCount
 		Level:0 -1.000000
@@ -55,12 +55,12 @@ instantAction
 		Level:2 -1.000000
 		Level:3 -1.000000
 	effectInfo
-	effectAttachInfo
-		attachType "Invalid"
-	smallEffectName ""
-	mediumEffectName ""
-	largeEffectName ""
-	soundID ""
+		effectAttachInfo
+			attachType "Invalid"
+		smallEffectName ""
+		mediumEffectName ""
+		largeEffectName ""
+		soundID ""
 numPeriodicActions 0
 numOverTimeActions 0
 numEntityModifiers 0

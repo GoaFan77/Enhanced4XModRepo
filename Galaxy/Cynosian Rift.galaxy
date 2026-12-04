@@ -118,7 +118,7 @@ star
 		inGameName ""
 		type "RandomTrue"
 		pos [ 41 , 60 ]
-		owner "Player3"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -143,7 +143,7 @@ star
 		inGameName ""
 		type "Desert"
 		pos [ 50 , 61 ]
-		owner "Player3"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -168,7 +168,7 @@ star
 		inGameName ""
 		type "RandomTrue"
 		pos [ 59 , 60 ]
-		owner "Player3"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -193,7 +193,7 @@ star
 		inGameName ""
 		type "Ice"
 		pos [ 27 , 50 ]
-		owner "Player3"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -218,7 +218,7 @@ star
 		inGameName ""
 		type "Asteroid"
 		pos [ 26 , 63 ]
-		owner "Player3"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -243,7 +243,7 @@ star
 		inGameName ""
 		type "Wormhole"
 		pos [ 19 , 58 ]
-		owner "Player3"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -268,7 +268,7 @@ star
 		inGameName ""
 		type "Asteroid"
 		pos [ 74 , 51 ]
-		owner "Player3"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -293,7 +293,7 @@ star
 		inGameName ""
 		type "Wormhole"
 		pos [ 69 , 44 ]
-		owner "Player3"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -318,7 +318,7 @@ star
 		inGameName ""
 		type "Ice"
 		pos [ 74 , 63 ]
-		owner "Player3"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0

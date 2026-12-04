@@ -13,10 +13,10 @@ instantAction
 	instantActionTriggerType "OnDelay"
 	delayTime 0.000000
 	damage
-	Level:0 20.000000
-	Level:1 20.000000
-	Level:2 20.000000
-	Level:3 20.000000
+		Level:0 20.000000
+		Level:1 20.000000
+		Level:2 20.000000
+		Level:3 20.000000
 	damageAffectType "AFFECTS_ONLY_SHIELDS"
 	damageType "ENERGY"
 	isDamageShared FALSE

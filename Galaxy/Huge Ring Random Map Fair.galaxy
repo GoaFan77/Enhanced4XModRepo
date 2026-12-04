@@ -88,7 +88,7 @@ randomizerParams
 				planetTypeCount 1
 				planetType "PirateBase"
 		ring
-		starRadiusRange
+			starRadiusRange
 				minPercentage 0.600000
 				maxPercentage 0.725000
 			militiaColonizationPerc 0.000000

@@ -84,17 +84,17 @@ randomizerParams
 				planetTypeCount 1
 				planetType "RandomTrueNonTerran"
 		ring
-		starRadiusRange
-			minPercentage 0.250000
-			maxPercentage 0.35000
-		militiaColonizationPerc 0
-		planetGroupCount 2
-		planetGroup
+			starRadiusRange
+				minPercentage 0.250000
+				maxPercentage 0.35000
+			militiaColonizationPerc 0
+			planetGroupCount 2
+			planetGroup
 				minCount 4
 				maxCount 4
 				planetTypeCount 1
 				planetType "AsteroidOrMoon"
-		planetGroup
+			planetGroup
 				minCount 1
 				maxCount 1
 				planetTypeCount 1

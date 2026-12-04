@@ -15,10 +15,10 @@ instantAction
 	conditionBuffType "Buff_E4X_IsCultureCenter"
 	conditionBuffShortName "IDS_Ability_E4X_IsCultureCenter_NAME"
 	damage
-	Level:0 2000.000000
-	Level:1 2000.000000
-	Level:2 2000.000000
-	Level:3 2000.000000
+		Level:0 2000.000000
+		Level:1 2000.000000
+		Level:2 2000.000000
+		Level:3 2000.000000
 	damageAffectType "AFFECTS_ONLY_HULL"
 	damageType "PHYSICAL"
 	isDamageShared FALSE

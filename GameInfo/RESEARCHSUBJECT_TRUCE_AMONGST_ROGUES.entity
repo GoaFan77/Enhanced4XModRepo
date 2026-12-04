@@ -33,7 +33,7 @@ MaxNumResearchLevels 1
 priority 1.000000
 researchBoolModifiers 1
 researchModifier
-modifierType "PirateRaidsOneLevelLower"
+	modifierType "PirateRaidsOneLevelLower"
 researchFloatModifiers 2
 researchModifier
 	modifierType "BountyBoughtAdjustment"

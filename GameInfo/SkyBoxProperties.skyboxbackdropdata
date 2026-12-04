@@ -20,7 +20,7 @@ properties
 	diffuseDarkColor ff7b90a1
 	ambientLiteColor ff17203c
 	ambientDarkColor ff101328
-	specularColor ff90a2590
+	specularColor ff90a259
 	dustCloudColor ff344595
 	numFarStarIconCloudTextureNames 3
 	textureName "galaxyspiral"

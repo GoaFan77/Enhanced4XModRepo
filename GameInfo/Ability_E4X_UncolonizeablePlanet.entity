@@ -26,8 +26,8 @@ onlyAutoCastWhenDamageTakenExceedsPerc 0.000000
 useCostType "Passive"
 researchPrerequisites
 	NumResearchPrerequisites 0
-		RequiredFactionNameID ""
-		RequiredCompletedResearchSubjects 0
+	RequiredFactionNameID ""
+	RequiredCompletedResearchSubjects 0
 nameStringID "IDS_Ability_ING_UncolonizeablePlanet_NAME"
 descStringID "IDS_Ability_ING_UncolonizeablePlanet_DESC"
 hudIcon "HUDICON_ABILITY_PLASMASTORM"

@@ -26,8 +26,8 @@ onlyAutoCastWhenDamageTakenExceedsPerc 0.000000
 useCostType "Passive"
 researchPrerequisites
 	NumResearchPrerequisites 0
-		RequiredFactionNameID ""
-		RequiredCompletedResearchSubjects 0
+	RequiredFactionNameID ""
+	RequiredCompletedResearchSubjects 0
 nameStringID ""
 descStringID ""
 hudIcon "HUDICON_ABILITY_DESTABILIZEHYPERSPACE"

@@ -45,7 +45,7 @@ star
 		inGameName ""
 		type "DeadAsteroid"
 		pos [ 39 , 37 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -182,7 +182,7 @@ star
 		inGameName ""
 		type "Asteroid"
 		pos [ 31 , 27 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -207,7 +207,7 @@ star
 		inGameName ""
 		type "Volcanic"
 		pos [ 47 , 67 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -232,7 +232,7 @@ star
 		inGameName ""
 		type "Terran"
 		pos [ 66 , 49 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -257,7 +257,7 @@ star
 		inGameName ""
 		type "Asteroid"
 		pos [ 54 , 26 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -282,7 +282,7 @@ star
 		inGameName ""
 		type "Asteroid"
 		pos [ 25 , 48 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -307,7 +307,7 @@ star
 		inGameName ""
 		type "Ice"
 		pos [ 62 , 65 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -332,7 +332,7 @@ star
 		inGameName ""
 		type "AsteroidOrDead"
 		pos [ 33 , 62 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -357,7 +357,7 @@ star
 		inGameName ""
 		type "WeightedRandom"
 		pos [ 66 , 39 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -382,7 +382,7 @@ star
 		inGameName ""
 		type "AsteroidOrDead"
 		pos [ 54 , 74 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -407,7 +407,7 @@ star
 		inGameName ""
 		type "AsteroidOrDead"
 		pos [ 71 , 59 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0

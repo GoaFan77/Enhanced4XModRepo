@@ -76,7 +76,7 @@ Weapon
 	SynchronizedTargeting TRUE
 	PointStaggerDelay 0.250000
 	TravelSpeed 0.000000
-		Duration 4.000000
+	Duration 4.000000
 	fireConstraintType "StarBaseUpgradeLevel"
 	requiredStarBaseWeaponLevel 1
 	WeaponEffects

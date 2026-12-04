@@ -43,7 +43,7 @@ star
 		inGameName ""
 		type "DeadAsteroid"
 		pos [ 40 , 40 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -180,7 +180,7 @@ star
 		inGameName ""
 		type "MoonFair"
 		pos [ 30 , 30 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -205,7 +205,7 @@ star
 		inGameName ""
 		type "TerranFair"
 		pos [ 50 , 70 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -230,7 +230,7 @@ star
 		inGameName ""
 		type "TerranFair"
 		pos [ 70 , 50 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -255,7 +255,7 @@ star
 		inGameName ""
 		type "AsteroidFair"
 		pos [ 49 , 25 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -280,7 +280,7 @@ star
 		inGameName ""
 		type "AsteroidFair"
 		pos [ 25 , 49 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -305,7 +305,7 @@ star
 		inGameName ""
 		type "IceFair"
 		pos [ 65 , 65 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -330,7 +330,7 @@ star
 		inGameName ""
 		type "VolcanicFair"
 		pos [ 40 , 66 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -355,7 +355,7 @@ star
 		inGameName ""
 		type "VolcanicFair"
 		pos [ 66 , 40 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -380,7 +380,7 @@ star
 		inGameName ""
 		type "PlasmaStormFair"
 		pos [ 55 , 75 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
@@ -405,7 +405,7 @@ star
 		inGameName ""
 		type "PlasmaStormFair"
 		pos [ 75 , 55 ]
-		owner "Player5"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0

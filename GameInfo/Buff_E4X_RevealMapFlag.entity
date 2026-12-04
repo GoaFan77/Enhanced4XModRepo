@@ -13,7 +13,7 @@ instantAction
 	instantActionTriggerType "OnDelay"
 	delayTime 0.000000
 	buffType "BuffMinorFactionExploreNearbyPlanets"
-		targetFilter
+	targetFilter
 		numOwnerships 2
 		ownership "AlliedOrEnemy"
 		ownership "NoOwner"

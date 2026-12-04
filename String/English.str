@@ -1052,7 +1052,7 @@ StringInfo
 	Value "Ultimate Transcendence"
 StringInfo
 	ID "IDS_RESEARCH_E4X_UltimateTrancendence_DESC"
-	 Value "Your spiritual leaders have reached a level of enlightenment capable of maintaining constant communication to those in the beyond, making it easier to bring back true believers and converts to life."
+	Value "Your spiritual leaders have reached a level of enlightenment capable of maintaining constant communication to those in the beyond, making it easier to bring back true believers and converts to life."
 StringInfo
 	ID "IDS_RESEARCH_E4X_EternalIllumination_NAME"
 	Value "Eternal Illumination"
@@ -1931,7 +1931,7 @@ StringInfo
 	Value "Protected deep within the starbase is the original starbase constructor. Should the starbase be destroyed, it will emerge intact, but it will take several minutes to power up again."
 StringInfo
 	ID "IDS_CannonShell_E4X_BioWeapon_NAME"
-	    Value "Bioweapon Canister"
+	Value "Bioweapon Canister"
 StringInfo
 	ID "IDS_CannonShell_E4X_BioWeapon_DESC"
 	Value "An insidious shell loaded with an ancient bioengineered pathogen, it inflicts a terrible plague on the planet it impacts."

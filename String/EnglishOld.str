@@ -1670,7 +1670,7 @@ StringInfo
         Value "Protected deep within the starbase is the original starbase constructor. Should the starbase be destroyed it will emerge intact, but it will take several minutes to power up again."
 StringInfo
         ID "IDS_CannonShell_E4X_BioWeapon_NAME"
-            Value "Bioweapon Canister"
+        Value "Bioweapon Canister"
 StringInfo
         ID "IDS_CannonShell_E4X_BioWeapon_DESC"
         Value "An insidious shell loaded with an ancient engineered pathogen, it inflicts a terrible plague on the planet it impacts."
@@ -8810,7 +8810,7 @@ StringInfo
 	Value "Illuminator Design"
 StringInfo
 	ID "IDS_RESEARCHSUBJECT_FRIGATEACCESS_LONGRANGEPSI_DESCRIPTION"
-	Value "Grants access to Illuminator Vessels - strong warships equipped with many long range beam weapons.""
+	Value "Grants access to Illuminator Vessels - strong warships equipped with many long range beam weapons."
 StringInfo
 	ID "IDS_RESEARCHSUBJECT_FRIGATEACCESS_LONGRANGEPHASE_NAME"
 	Value "Assailant Prototype"
@@ -9350,7 +9350,7 @@ StringInfo
 	Value "Forewarning"
 StringInfo
 	ID "IDS_RESEARCHSUBJECT_HYPERSPACE_DETECTIONPSI0_DESCRIPTION"
-	Value "Frightening visions of the future warn scryers of incoming enemy ships during their phase jump to your empire's planets.""
+	Value "Frightening visions of the future warn scryers of incoming enemy ships during their phase jump to your empire's planets."
 StringInfo
 	ID "IDS_RESEARCHSUBJECT_HYPERSPACE_DETECTIONPSI1_NAME"
 	Value "Acute Premonitions"
@@ -10115,7 +10115,7 @@ StringInfo
 	Value "Allows your allies to utilize your phase gate networks."
 StringInfo
 	ID "IDS_RESEARCHSUBJECT_SHARED_SHIELD_TECH_NAME"
-	Value "Shared Shield Tech.""
+	Value "Shared Shield Tech."
 StringInfo
 	ID "IDS_RESEARCHSUBJECT_SHARED_SHIELD_TECH_DESCRIPTION"
 	Value "Shared technology gives your forces increased shield strength, mitigation and regeneration."
@@ -12713,7 +12713,7 @@ StringInfo
 	Value "Malice"
 StringInfo
 	ID "IDS_ABILITY_SPREADWEAPONDAMAGE_DESCRIPTION"
-	Value "Causes affected enemies to suffer damage whenever any one of them is damaged by weapons fire.""
+	Value "Causes affected enemies to suffer damage whenever any one of them is damaged by weapons fire."
 StringInfo
 	ID "IDS_ABILITY_SPRINT_NAME"
 	Value "Intercept"
@@ -25073,7 +25073,7 @@ StringInfo
 	Value "Loading..."
 StringInfo
 	ID "IDS_ONGAMEWIN"
-	Value "You are victorious.""
+	Value "You are victorious."
 StringInfo
 	ID "IDSGalaxyInfoWindowScenarioRequiredDLC"
 	Value "This map has been enabled by the %s DLC."

@@ -148,9 +148,9 @@ Weapon
 		beamGlowTextureName "AdventBeam_Glow"
 		beamCoreTextureName "AdventBeam_Core"
 		beamWidth 80.000000
-        beamGlowColor ffffffff
-        beamCoreColor ffffffff
-        beamTilingRate 0.650000
+		beamGlowColor ffffffff
+		beamCoreColor ffffffff
+		beamTilingRate 0.650000
 Weapon
 	WeaponType "Projectile"
 	damageEnums

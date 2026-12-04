@@ -1468,7 +1468,7 @@ star
 		inGameName ""
 		type "PirateBase"
 		pos [ 102 , 108 ]
-		owner "Player8"
+		owner ""
 		isHomePlanet FALSE
 		normalStartUpgradeLevelForPopulation 0
 		normalStartUpgradeLevelForCivilianModules 0
