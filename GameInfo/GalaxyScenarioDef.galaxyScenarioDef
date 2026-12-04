@@ -81,7 +81,7 @@ starType
 	designStringId "IDSGalaxyScenarioTypeStarPulsar"
 	orbitBodyTypeCount 1
 	orbitBodyType "PulsarStar"
-planetTypeCount 109
+planetTypeCount 110
 planetType
 	designName "WeightedNonIce"
 	designStringId "IDSGalaxyScenarioTypePlanetWeightedNonIce"
@@ -965,6 +965,11 @@ planetType
 	designStringId "IDSGalaxyScenarioTypePlanetDeadAsteroid"
 	orbitBodyTypeCount 1
 	orbitBodyType "DeadAsteroid"	
+planetType
+	designName "DeadAsteroidFair"
+	designStringId "IDSGalaxyScenarioTypePlanetDeadAsteroid"
+	orbitBodyTypeCount 1
+	orbitBodyType "DeadAsteroidFair"
 planetType
 	designName "AsteroidBelt"
 	designStringId "IDSGalaxyScenarioTypePlanetAsteroidBelt"
