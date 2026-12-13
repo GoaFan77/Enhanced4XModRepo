@@ -646,3 +646,10 @@ v1.2	- Many adjustments to ship abilities, most are just stat changes, but new e
 		-Doubled the regeneration rate of all scouts to help them survive longer.
 		-Advent Beam Turret's Synergy ability nerfed. Requires 10 stacks instead of 4 to reach the max additional shield/damage.
 		-Fixed a bug with vanilla map Hyperion's Gate that prevented the Terran planets next to the Stars from being militia owned worlds.
+		-Added and updated beam firing effects for Kol and Advent beam weapons.
+		-Fixed Mining Rush random event spawning on planets without mines.
+		-Starbase and Experience artifacts can now be found at exploration level 2 instead of level 3 as intended.
+		-Added a map-maker Max Pop flag that fully populates its planet.
+		-Reduced the movement and hyperspace exit radius of the Orange Star and lowered its starbase limit from 4 to 2, to be consistent with other stars.
+		-Added a fair-map Dead Asteroid planet type for map designers.
+		-Dunov's EMP Blast no longer affects invulnerable units.
